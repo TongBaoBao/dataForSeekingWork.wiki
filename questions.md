@@ -6,3 +6,7 @@ https://zhidao.baidu.com/question/489130065019093252.html
 
 2、通讯发展史
 https://www.zhihu.com/question/24845430 
+1G：第一代移动通信系统是模拟蜂窝移动通信，FDMA
+2G：第二代移动通信技术加入更多的多址技术，包括TDMA和CDMA
+3G：WCDMA、CDMA2000 EVDO、TD-SCDMA
+4G：LTE
