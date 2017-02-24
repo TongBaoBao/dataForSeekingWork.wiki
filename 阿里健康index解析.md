@@ -26,6 +26,6 @@
    *  `jk-list-wrap` 分类显示栏 
    *  `jk-join-wrap` 联盟信息 
    *  `jk-join-wrap` 商家入驻
-   *  `footer`       底部导航   
+   *  `footer`       底部导航       
 >  `sys`             悬浮式导航    
    
