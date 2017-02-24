@@ -11,5 +11,15 @@
 >  标签为页面上的所有链接规定默认地址或默认目标     
 
 ## icon    
->  兼容不同设备   
+>  兼容不同设备    
 
+## 框架   
+>  kissy    
+>  jquery   
+
+## HTML结构   
+>  `header` 导航栏   
+>  `header-line` 导航栏与内容的分界线   
+>  `dicv-wapper`  
+>  `sys`
+   
