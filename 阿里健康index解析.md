@@ -2,7 +2,7 @@
     
 *  name = `description` ： `content` = 搜索引擎描述   
 *  `http-equiv` ： HTTP-EQUIV类似于HTTP的头部协议，它回应给浏览器一些有用的信息，以帮助正确和精确地显示网页内容   
-   | `Content-Type` : 设定页面使用的字符集   
-   | `pragma` : 禁止浏览器从本地机的缓存中调阅页面内容   
+   * `Content-Type` : 设定页面使用的字符集   
+   * `pragma` : 禁止浏览器从本地机的缓存中调阅页面内容   
    | `cache-control` : 用于控制HTTP缓存,no-cache  指示请求或响应消息不能缓存   
    | `expires` : 表示存在时间，允许客户端在这个时间之前不去检查（发请求），等同max-age的效果    
