@@ -18,8 +18,14 @@
 >  jquery   
 
 ## HTML结构   
->  `header` 导航栏   
->  `header-line` 导航栏与内容的分界线   
->  `dicv-wapper`  
->  `sys`
+>  `header`          导航栏   
+>  `header-line`     导航栏与内容的分界线   
+>  `div-wrapper`     主体内容
+   *  `banner`       动态画布   
+   *  `notice div`   消息框   
+   *  `jk-list-wrap` 分类显示栏 
+   *  `jk-join-wrap` 联盟信息 
+   *  `jk-join-wrap` 商家入驻
+   *  `footer`       底部导航
+>  `sys`             悬浮式导航
    
