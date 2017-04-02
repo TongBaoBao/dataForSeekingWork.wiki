@@ -8,4 +8,8 @@
 [宣讲会查询系统](http://xjh.haitou.cc/)   
 
 ***
-[四川大学就业网](http://222.18.15.135/jiuye/news.php?type_id=4)
+[四川大学就业网](http://222.18.15.135/jiuye/news.php?type_id=4)   
+
+
+***
+[js技巧](http://www.cnblogs.com/jarson-7426/p/5962610.html)
