@@ -39,6 +39,8 @@ function checkPalindrom(str) {
 }
 </pre>   
 
+[十大算法考题](https://mp.weixin.qq.com/s?__biz=MzAxODE2MjM1MA==&mid=2651551427&idx=1&sn=209ca1873f33c95572b919b2a5940dc9&chksm=8025a102b752281459f7b6d26ffba3c03a826ee3041fcb50f67bc2cb1147d8b4e5780886bd7b&mpshare=1&scene=1&srcid=04228r7OXxASQTnsGbxNyRf8&key=d161bd8ed7735c956228ff2b428dc91c06863e4e117cf2687ff55a365395af72401b2de516f2602ec9abb7451d589487bedfbc755136b350058f1d143ae71eb8e789231c39db6f1c61424dfcf06f4e4d&ascene=0&uin=MjMzNTU2OTQ4MQ%3D%3D&devicetype=iMac+MacBookPro12%2C1+OSX+OSX+10.10.5+build(14F27)&version=11000003&pass_ticket=QWigDgnfV9e9haQhYL2hor42amfvoVsyhFG6miocG4txpW%2FFfZcXzEV7E%2FnEy%2FkO)   
+
 ## 数组去重    
 > 主要要借助Object的使用，利用Key来进行筛选   
 
