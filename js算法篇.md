@@ -133,7 +133,7 @@ function quickSort(arr){
    var middleE = arr[0];
    for(var i=1; i<l; i++) {
       if(arr[i]<middleE){
-        leftArr.push(arr[i];
+        leftArr.push(arr[i]);
       }else{
          rightArr.push(arr[i]);
       }
