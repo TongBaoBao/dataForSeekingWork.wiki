@@ -43,7 +43,7 @@ function checkPalindrom(str) {
 > 主要要借助Object的使用，利用Key来进行筛选   
 
 <pre>
-function checkPalindrom(str) {
+function uniqueArr(arr) {
   return str == str.split('').reverse().join('');
 }
 </pre>   
