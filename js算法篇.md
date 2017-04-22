@@ -81,5 +81,63 @@ function compArrNum(arr) {
 > 善于利用js字符操作方法`charAt`
 > 先统计出每个字母出现的个数，然后再找出个数的最大值   
  
+<pre>
+function findMaxDuplicateChar(str) {
+   if(str.length==1||str.length==0) return str;
+   var charObj = {};
+   for(var i=0;i<str.length;i++) {
+      if(!charObj[str.charAt(i)]){
+         charObj[str.charAt(i)] = 1;
+      }else{
+         charObj[str.charAt(i)]++;
+      }
+   }
+console.log(charObj)
+   var resultChar = '';
+   var maxValue = 1;
+   for(var key in charObj) {
+      if(charObj[key]>maxValue){
+         resultChar = key;
+         maxValue = charObj[key];
+      }
+   }
+   return resultChar+':'+maxValue
+}
+</pre>
 
+## 冒泡排序   
+<pre>
+function bubbleSort(arr){
+   if(arr.length<=1) return arr;
+   var l = arr.length;
+   for(var i=0;i<l-1;i++){
+      for(var j=i+1;j<l;j++){
+         if(arr[i]>arr[j]){
+            var tmp = arr[j];
+            arr[j] = arr[i];
+            arr[i] = tmp;
+         }
+      }
+   }
+   return arr;
+}
+</pre>
 
+## 快速排序   
+<pre>
+function quickSort(arr){
+   if(arr.length<=1) return arr;
+   var l = arr.length;
+   var leftArr = [];
+   var rightArr = [];
+   var middleE = arr[0];
+   for(var i=1;i<l;i++) {
+      if(arr[i]<middleE) {
+         leftArr.push(arr[i];
+      }else{
+         rightArr.push(arr[i];
+      }
+   }
+   return [].concat(quickSort(leftArr),middleE,quickSort(rightArr));
+}
+</pre>
