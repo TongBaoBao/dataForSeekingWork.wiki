@@ -30,4 +30,12 @@ function deepCopy(source) {
 ## 判断一个单词是否是回文     
 > 回文就是指一个单词从开头和结尾读是一样的意思，即一个单词轴对称    
 
->
+> 利用for循环将字母挨个颠倒肯定可以
+> 简单的方法就是善于利用字符串的几个常用方法：`split()` `reverse()` `join()`
+<pre>
+function checkPalindrom(str) {
+  return str == str.split('').reverse().join('');
+}
+</pre>   
+
+
