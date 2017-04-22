@@ -135,7 +135,7 @@ function quickSort(arr){
       if(arr[i]<middleE){
         leftArr.push(arr[i];
       }else{
-         rightArr.push(arr[i];
+         rightArr.push(arr[i]);
       }
    }
    return [].concat(quickSort(leftArr),middleE,quickSort(rightArr));
