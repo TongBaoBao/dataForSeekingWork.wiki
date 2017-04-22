@@ -13,3 +13,14 @@ function shadowCopy(source) {
    return result;
 }
 </pre>
+
+> 深拷贝：需要用到递归   
+<pre>
+function deepCopy(source) {
+  var result = [];
+  for (var key in source) {
+    result[key] = source[key]===Object?deepCopy(source[key]):source[key];
+  }
+  return result;
+}
+</pre>
