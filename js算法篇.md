@@ -44,7 +44,16 @@ function checkPalindrom(str) {
 
 <pre>
 function uniqueArr(arr) {
-  return str == str.split('').reverse().join('');
+  var result = [];
+  var hashTable = {};
+  if (arr.length==0) return arr;
+  for (var key in arr) {
+     if (!hashTable[key]) {
+       hashTable[key] = arr[key];
+       result[key] = arr[key];
+    }
+  }
+  return result;
 }
 </pre>   
 
