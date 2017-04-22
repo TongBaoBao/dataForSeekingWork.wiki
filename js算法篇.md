@@ -48,13 +48,31 @@ function uniqueArr(arr) {
   var hashTable = {};
   if (arr.length==0) return arr;
   for (var key in arr) {
-     if (!hashTable[key]) {
-       hashTable[key] = arr[key];
-       result[key] = arr[key];
+     if (!hashTable[arr[key]]) {
+       hashTable[arr[key]] = arr[key];
+       result.push(arr[key]);
     }
   }
   return result;
 }
-</pre>   
+</pre> 
+
+## 数组计算重复元素个数   
+> 主要要借助Object的使用，利用Key来进行筛选     
+
+<pre>
+function uniqueArr(arr) {
+  var result = [];
+  var hashTable = {};
+  if (arr.length==0) return arr;
+  for (var key in arr) {
+     if (!hashTable[arr[key]]) {
+       hashTable[arr[key]] = arr[key];
+       result.push(arr[key]);
+    }
+  }
+  return result;
+}
+</pre> 
 
 
