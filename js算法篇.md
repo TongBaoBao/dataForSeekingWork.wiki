@@ -42,5 +42,10 @@ function checkPalindrom(str) {
 ## 数组去重    
 > 主要要借助Object的使用，利用Key来进行筛选   
 
+<pre>
+function checkPalindrom(str) {
+  return str == str.split('').reverse().join('');
+}
+</pre>   
 
 
