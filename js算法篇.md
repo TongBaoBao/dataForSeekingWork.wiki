@@ -3,7 +3,8 @@
  
 > 浅拷贝与深拷贝都是开辟另一个地址存储拷贝的变量，但是区别是，在一个对象内部还有对象时，即一个变量是由多层对象组成，浅拷贝时，除第一层变量有新的地址，其他层变量仍是指向一个地址。也就是说，在浅拷贝中，例如第二层变量也会同时变化。      
 
-> 浅拷贝：`slice(0)`  `concat()` `for hasOwnProperty`    
+### 浅拷贝
+> `slice(0)`  `concat()` `for hasOwnProperty`    
 <pre>
 function shadowCopy(source) {
    var result = [];
@@ -14,7 +15,8 @@ function shadowCopy(source) {
 }
 </pre>
 
-> 深拷贝：需要用到递归   
+### 深拷贝
+> 需要用到递归   
 <pre>
 function deepCopy(source) {
   var result = [];
