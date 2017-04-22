@@ -61,18 +61,23 @@ function uniqueArr(arr) {
 > 主要要借助Object的使用，利用Key来进行筛选     
 
 <pre>
-function uniqueArr(arr) {
-  var result = [];
-  var hashTable = {};
-  if (arr.length==0) return arr;
+function compArrNum(arr) {
+  var result = {};
+  if (arr.length==0) return [];
   for (var key in arr) {
-     if (!hashTable[arr[key]]) {
-       hashTable[arr[key]] = arr[key];
-       result.push(arr[key]);
+     if (!result[arr[key]]) {
+        result[arr[key]] = 1;
+    }else{
+        result[arr[key]] ++;
     }
   }
   return result;
 }
 </pre> 
+
+## 统计一个字符串出现最多的字母     
+> 善于利用js字符操作方法`charAt`
+> 先统计出每个字母出现的个数，然后再找出个数的最大值   
+ 
 
 
